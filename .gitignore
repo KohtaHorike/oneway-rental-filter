@@ -35,6 +35,9 @@ Thumbs.db
 *.p12
 *.mobileprovision
 
+# Claude Code
+.claude/
+
 # Logs
 *.log
 npm-debug.log*

@@ -4,6 +4,8 @@
 
 > **注意:** 本拡張機能は非公式です。トヨタ自動車株式会社およびトヨタモビリティサービス株式会社とは一切関係ありません。
 
+> **免責事項:** 本ツールはユーザー自身のブラウザ表示をカスタマイズするものであり、サーバーへの追加リクエストやデータの送信は一切行いません。利用は自己責任でお願いします。対象サイトの利用規約を遵守してください。
+
 ## 機能
 
 - 予約済み車両（`show-entry-end`クラス）を非表示にします
@@ -16,7 +18,7 @@
 
 1. このリポジトリをクローンまたはダウンロードします
    ```
-   git clone https://github.com/kohtahorike/katamichi-go-toyota.git
+   git clone https://github.com/kohtahorike/oneway-rental-filter.git
    ```
 2. Chromeで `chrome://extensions` を開きます
 3. 右上の「デベロッパーモード」をONにします
@@ -37,7 +39,7 @@ Safari Web Extensionとして利用するには、Xcodeでのビルドが必要�
 
 1. このリポジトリをクローンします
    ```
-   git clone https://github.com/kohtahorike/katamichi-go-toyota.git
+   git clone https://github.com/kohtahorike/oneway-rental-filter.git
    ```
 2. ターミナルで以下のコマンドを実行し、Xcodeプロジェクトに変換します
    ```
