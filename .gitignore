@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build output
+dist/
+build/
+*.crx
+*.pem
+*.zip
+
+# Safari extension build artifacts
+safari-extension/*/build/
+safari-extension/*/*.xcodeproj/xcuserdata/
+safari-extension/*/*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcarchive
+DerivedData/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment & secrets
+.env
+.env.*
+*.key
+*.p12
+*.mobileprovision
+
+# Logs
+*.log
+npm-debug.log*
