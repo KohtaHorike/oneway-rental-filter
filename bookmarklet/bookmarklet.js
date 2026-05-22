@@ -1,0 +1,1 @@
+javascript:void(function(){var s=document.getElementById("katamichi-filter-style");if(s){s.remove()}else{s=document.createElement("style");s.id="katamichi-filter-style";s.textContent=".show-entry-end{display:none!important}";document.head.appendChild(s)}})()

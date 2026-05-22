@@ -9,7 +9,7 @@
 ## 機能
 
 - 予約済み車両（`show-entry-end`クラス）を非表示にします
-- ポップアップからフィルターのON/OFFを切り替えられます
+- ブックマークレットまたはポップアップからフィルターのON/OFFを切り替えられます
 - データの収集や外部通信は一切行いません
 
 ## インストール方法
@@ -25,37 +25,23 @@
 4. 「パッケージ化されていない拡張機能を読み込む」をクリックします
 5. `chrome-extension` フォルダを選択します
 
-### Safari（macOS）
+### Safari / その他のブラウザ（ブックマークレット）
 
-Safari Web Extensionとして利用するには、Xcodeでのビルドが必要です。
+Xcodeやビルド不要で、どのブラウザでも使えます。
 
-#### 前提条件
-
-- macOS
-- Xcode（App Storeから無料でインストール可能）
-- Xcode Command Line Tools
-
-#### 手順
-
-1. このリポジトリをクローンします
+1. 以下のコードをコピーします
    ```
-   git clone https://github.com/kohtahorike/oneway-rental-filter.git
+   javascript:void(function(){var s=document.getElementById("katamichi-filter-style");if(s){s.remove()}else{s=document.createElement("style");s.id="katamichi-filter-style";s.textContent=".show-entry-end{display:none!important}";document.head.appendChild(s)}})()
    ```
-2. ターミナルで以下のコマンドを実行し、Xcodeプロジェクトに変換します
-   ```
-   xcrun safari-web-extension-converter safari-extension --app-name "ワンウェイレンタカー空き枠フィルター" --bundle-identifier com.example.oneway-filter
-   ```
-3. Xcodeが自動的に開くので、左上の再生ボタン（▶）をクリックしてビルドします
-4. 「Safariの環境設定」→「拡張機能」を開きます
-5. 「ワンウェイレンタカー空き枠フィルター」にチェックを入れて有効にします
-
-> **補足:** Safariの「開発」メニュー →「未署名の拡張機能を許可」を有効にする必要がある場合があります。
+2. ブラウザで適当なページをブックマークに追加します
+3. 追加したブックマークを編集し、URLを上記のコードに置き換えます
+4. 名前を「空き枠フィルター」などに変更します
 
 ## 使い方
 
 1. [片道GO!のページ](https://cp.toyota.jp/rentacar/)にアクセスします
-2. 拡張機能が自動的に予約済み車両を非表示にします
-3. ツールバーのアイコンをクリックするとフィルターのON/OFFを切り替えられます
+2. **Chrome拡張機能の場合:** 自動的に予約済み車両を非表示にします。ツールバーのアイコンからON/OFF切り替え可能です
+3. **ブックマークレットの場合:** ブックマークをクリックするとフィルターがON/OFFで切り替わります
 
 ## ライセンス
 
